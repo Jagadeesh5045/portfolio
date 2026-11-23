@@ -102,6 +102,24 @@ export const ROWS: Row[] = [
         art: 'linear-gradient(135deg, #082f2e 0%, #0f766e 55%, #38bdf8 100%)',
       },
       {
+        id: 'calibration-lab',
+        name: 'calibration-lab',
+        tagline: 'A risk model judged on its probabilities, not just its ranking.',
+        description:
+          'Readmission risk modelling built around calibration, in Python and NumPy with no ML framework: logistic regression trained by gradient descent on 3,000 synthetic discharges, Platt and isotonic calibrators fitted on the validation split only and selected by log loss (isotonic test log loss 0.6491 against Platt 0.4390), a cost-based threshold of 0.11 that cut test cost to £19,710 from £41,280 at the default 0.5, and a slice audit finding the 2+ prior admissions group worst by Brier at 0.182. Test ROC-AUC 0.8027, ECE 0.0497 to 0.0414 after calibration. 8 tests green.',
+        year: '2026',
+        badge: 'Project',
+        tags: ['Python', 'NumPy', 'ML evaluation', 'Calibration'],
+        metrics: ['Test ROC-AUC 0.8027, ECE 0.0414', 'Threshold 0.11, cost £19,710 vs £41,280', '8 tests green'],
+        links: [
+          {
+            label: 'View on GitHub',
+            url: 'https://github.com/Jagadeesh5045/AI-builds/tree/main/projects/calibration-lab',
+          },
+        ],
+        art: 'linear-gradient(135deg, #1e1b4b 0%, #6d28d9 55%, #38bdf8 100%)',
+      },
+      {
         id: 'groundcheck',
         name: 'groundcheck',
         tagline: 'Which claims in this RAG answer are actually true?',
@@ -545,6 +563,7 @@ export const PROFILE = {
     'LangGraph',
     'ChromaDB',
     'MLOps',
+    'Probability calibration',
     'Docker',
     'AWS',
     'Spark',
