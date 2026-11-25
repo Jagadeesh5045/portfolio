@@ -411,6 +411,24 @@ export const ROWS: Row[] = [
     subtitle: 'articles, papers and open threads',
     items: [
       {
+        id: 'care-wait-article',
+        name: 'Waiting List Analytics Article',
+        tagline: 'Every number in the briefing, verified.',
+        description:
+          'I Built a Waiting List Analytics System, Then Made the AI Prove Every Number It Wrote. The write-up of the care-wait-analytics flagship: 6,075 raw rows, 75 quarantined, 6,000 clean, median wait 97 days, 26.4% breach rate, breach-risk ROC-AUC 0.8516, and a generated briefing verified to 0 ungrounded numbers. Published on Medium in November 2026.',
+        year: '2026',
+        badge: 'Article',
+        tags: ['Health analytics', 'Data quality', 'Technical writing'],
+        metrics: ['Median wait 97 days, breach 26.4%', 'Breach-risk ROC-AUC 0.8516', '0 ungrounded numbers'],
+        links: [
+          {
+            label: 'Read on Medium',
+            url: 'https://medium.com/@padalajagadeesh578/i-built-a-waiting-list-analytics-system-then-made-the-ai-prove-every-number-it-wrote-e8f1aedb370b',
+          },
+        ],
+        art: 'linear-gradient(135deg, #082f2e 0%, #0f766e 55%, #38bdf8 100%)',
+      },
+      {
         id: 'rag-evals-article',
         name: 'RAG Evals Article',
         tagline: 'Results table plus code, no hand-waving.',
@@ -420,7 +438,12 @@ export const ROWS: Row[] = [
         badge: 'Article',
         tags: ['RAG', 'Evaluation', 'Technical writing'],
         metrics: ['Real results table', 'Working code included', 'Submitted to Towards Data Science'],
-        links: [{ label: 'Read on Medium', url: 'https://medium.com/@padalajagadeesh578' }],
+        links: [
+          {
+            label: 'Read on Medium',
+            url: 'https://medium.com/@padalajagadeesh578/title-i-built-a-rag-system-that-cites-its-sources-the-evals-taught-me-more-than-the-build-5996da7ac7c9',
+          },
+        ],
         art: 'linear-gradient(135deg, #03211f 0%, #0f766e 55%, #2dd4bf 100%)',
       },
       {
