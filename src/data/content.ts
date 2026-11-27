@@ -48,6 +48,24 @@ export const ROWS: Row[] = [
     subtitle: 'Data analytics: pipelines, models and dashboards',
     items: [
       {
+        id: 'aml-alert-analytics',
+        name: 'aml-alert-analytics',
+        tagline: 'AML alerts you can rank, with reasons an analyst can use.',
+        description:
+          'Finance-sector flagship pairing data analytics with AI: a synthetic anti-money-laundering alert pipeline into a SQLite warehouse, with data-quality checks quarantining 75 rows before 10,000 alerts are loaded. SQL analytics show 17.1% of alerts confirmed suspicious, the large transaction rule riskiest at 22.2%, high risk tier customers at 32.9% against 12.3% for low tier, and alerts of £50,000 or more at 33.9%. A Gradient Boosting triage model (ROC-AUC 0.727) ranks the analyst queue so the riskiest 10% of alerts holds 27.0% of all confirmed-suspicious cases, each top alert comes with plain-English reasons, and a management briefing has all 10 of its numbers verified before it goes out. 8 tests green.',
+        year: '2026',
+        badge: 'Flagship',
+        tags: ['Python', 'SQL', 'SQLite', 'Scikit-learn', 'AML analytics'],
+        metrics: ['10,000 alerts loaded, 75 quarantined', 'Confirmed suspicious 17.1%, riskiest rule 22.2%', 'ROC-AUC 0.727, top-decile capture 27.0%'],
+        links: [
+          {
+            label: 'View on GitHub',
+            url: 'https://github.com/Jagadeesh5045/AI-builds/tree/main/flagship/aml-alert-analytics',
+          },
+        ],
+        art: 'linear-gradient(135deg, #111827 0%, #7c2d12 55%, #eab308 100%)',
+      },
+      {
         id: 'readmission-risk-analytics',
         name: 'readmission-risk-analytics',
         tagline: 'Readmissions you can see coming, with reasons you can act on.',
@@ -574,6 +592,7 @@ export const PROFILE = {
     'DuckDB',
     'Data engineering and ETL',
     'Fraud and risk analytics',
+    'AML and financial crime analytics',
     'Health analytics',
     'Scikit-learn',
     'Flask and FastAPI',
