@@ -120,6 +120,24 @@ export const ROWS: Row[] = [
         art: 'linear-gradient(135deg, #082f2e 0%, #0f766e 55%, #38bdf8 100%)',
       },
       {
+        id: 'price-elasticity-lab',
+        name: 'price-elasticity-lab',
+        tagline: 'The obvious elasticity estimate is wrong. This shows by how much.',
+        description:
+          'Price elasticity estimation built around confounding, in Python and NumPy: seeded retail demand over 104 weeks in 3 categories with known true elasticities (-0.9, -1.7, -2.4), where promotions lift demand and coincide with discounts. A naive log-log regression misses by 1.396 on average; controlling for promotion and seasonality cuts the error to 0.116, with 400-resample bootstrap intervals per category and a bounded revenue what-if reported with its limits. 6 tests green.',
+        year: '2026',
+        badge: 'Project',
+        tags: ['Python', 'NumPy', 'Statistics', 'Causal thinking'],
+        metrics: ['Naive error 1.396, controlled 0.116', 'Error cut 91.7% by controlling for promo', '6 tests green'],
+        links: [
+          {
+            label: 'View on GitHub',
+            url: 'https://github.com/Jagadeesh5045/AI-builds/tree/main/projects/price-elasticity-lab',
+          },
+        ],
+        art: 'linear-gradient(135deg, #052e16 0%, #15803d 55%, #facc15 100%)',
+      },
+      {
         id: 'calibration-lab',
         name: 'calibration-lab',
         tagline: 'A risk model judged on its probabilities, not just its ranking.',
@@ -606,6 +624,7 @@ export const PROFILE = {
     'ChromaDB',
     'MLOps',
     'Probability calibration',
+    'Price elasticity and regression',
     'Docker',
     'AWS',
     'Spark',
