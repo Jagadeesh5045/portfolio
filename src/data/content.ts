@@ -48,6 +48,24 @@ export const ROWS: Row[] = [
     subtitle: 'Data analytics: pipelines, models and dashboards',
     items: [
       {
+        id: 'ed-flow-analytics',
+        name: 'ed-flow-analytics',
+        tagline: 'Four-hour breaches you can see coming, with reasons you can act on.',
+        description:
+          'Health-sector flagship pairing data analytics with AI: a synthetic emergency department attendance pipeline into a SQLite warehouse, with data-quality checks quarantining 75 rows before 9,000 attendances are loaded. SQL analytics show 33.7% of attendances breached the 4-hour standard, triage category 5 patients breaching at 73.9% against 0.7% for category 1, mental health the highest-breach complaint at 57.9%, and the evening band riskiest at 45.4%. A Gradient Boosting breach-risk model (ROC-AUC 0.897) ranks the queue so the riskiest 10% of attendances holds 27.3% of all breaches, each high-risk attendance comes with plain-English reasons, and a management briefing has all 10 of its numbers verified before it goes out. 8 tests green.',
+        year: '2026',
+        badge: 'Flagship',
+        tags: ['Python', 'SQL', 'SQLite', 'Scikit-learn', 'Health analytics'],
+        metrics: ['9,000 attendances loaded, 75 quarantined', 'Breach 33.7%, triage 5 at 73.9%', 'ROC-AUC 0.897, top-decile capture 27.3%'],
+        links: [
+          {
+            label: 'View on GitHub',
+            url: 'https://github.com/Jagadeesh5045/AI-builds/tree/main/flagship/ed-flow-analytics',
+          },
+        ],
+        art: 'linear-gradient(135deg, #1a0533 0%, #7c2d12 55%, #38bdf8 100%)',
+      },
+      {
         id: 'aml-alert-analytics',
         name: 'aml-alert-analytics',
         tagline: 'AML alerts you can rank, with reasons an analyst can use.',
