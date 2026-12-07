@@ -138,6 +138,24 @@ export const ROWS: Row[] = [
         art: 'linear-gradient(135deg, #082f2e 0%, #0f766e 55%, #38bdf8 100%)',
       },
       {
+        id: 'cdc-ledger',
+        name: 'cdc-ledger',
+        tagline: 'A change stream you can replay without breaking the warehouse.',
+        description:
+          'Change data capture pipeline for an orders ledger, in pure Python standard library with SQLite: watermark extraction, data-contract validation with quarantine, applied-sequence deduplication, delete tombstones that keep history, and schema v1 to v2 evolution defaulted rather than rejected. On the seeded stream, 1,753 events were read, 1,700 applied, 50 duplicates skipped and 3 invalid events quarantined, leaving 1,120 current orders and £136,381.06 in revenue, reconciled in code as read = applied + duplicates + quarantined. Re-running the full stream applies 0 new events. 8 tests green.',
+        year: '2026',
+        badge: 'Project',
+        tags: ['Python', 'SQLite', 'CDC', 'Data pipelines'],
+        metrics: ['1,753 events read, 1,700 applied', '50 duplicates skipped, replay applies 0', '1,120 current orders, £136,381.06 revenue'],
+        links: [
+          {
+            label: 'View on GitHub',
+            url: 'https://github.com/Jagadeesh5045/AI-builds/tree/main/projects/cdc-ledger',
+          },
+        ],
+        art: 'linear-gradient(135deg, #082f2e 0%, #0e7490 55%, #a3e635 100%)',
+      },
+      {
         id: 'price-elasticity-lab',
         name: 'price-elasticity-lab',
         tagline: 'The obvious elasticity estimate is wrong. This shows by how much.',
@@ -627,6 +645,7 @@ export const PROFILE = {
     'Excel',
     'DuckDB',
     'Data engineering and ETL',
+    'Change data capture (CDC)',
     'Fraud and risk analytics',
     'AML and financial crime analytics',
     'Health analytics',
