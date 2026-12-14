@@ -138,6 +138,24 @@ export const ROWS: Row[] = [
         art: 'linear-gradient(135deg, #082f2e 0%, #0f766e 55%, #38bdf8 100%)',
       },
       {
+        id: 'service-desk-kpi',
+        name: 'service-desk-kpi',
+        tagline: 'Support KPIs a manager can actually check.',
+        description:
+          'Service desk KPI analytics in pure Python and SQL: a seeded 180-day ticket dataset (1,970 tickets) loaded into SQLite and measured with a named SQL KPI suite covering SLA breaches, first response against target, resolution by priority, team workload, backlog ageing, CSAT and reopen rates. The run shows a 19.8% breach rate (379 of 1,914 closed tickets), 95.43% of first responses inside target, CSAT of 3.98/5, and 33 of 56 open tickets already over 7 days old. Results render as a Markdown KPI board plus one CSV extract per query, and reconciliation tests check that monthly volume, backlog buckets and channel shares sum back to the totals. 11 tests green.',
+        year: '2026',
+        badge: 'Project',
+        tags: ['Python', 'SQL', 'SQLite', 'KPI reporting'],
+        metrics: ['1,970 tickets over 180 days', 'SLA breach 19.8%, first response 95.43% in target', '56 open, 33 over 7 days old'],
+        links: [
+          {
+            label: 'View on GitHub',
+            url: 'https://github.com/Jagadeesh5045/AI-builds/tree/main/projects/service-desk-kpi',
+          },
+        ],
+        art: 'linear-gradient(135deg, #1e1b4b 0%, #4338ca 55%, #22d3ee 100%)',
+      },
+      {
         id: 'cdc-ledger',
         name: 'cdc-ledger',
         tagline: 'A change stream you can replay without breaking the warehouse.',
@@ -646,6 +664,7 @@ export const PROFILE = {
     'DuckDB',
     'Data engineering and ETL',
     'Change data capture (CDC)',
+    'Service desk KPI reporting',
     'Fraud and risk analytics',
     'AML and financial crime analytics',
     'Health analytics',
