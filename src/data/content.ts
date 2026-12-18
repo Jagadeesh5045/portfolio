@@ -48,6 +48,24 @@ export const ROWS: Row[] = [
     subtitle: 'Data analytics: pipelines, models and dashboards',
     items: [
       {
+        id: 'payment-recovery-analytics',
+        name: 'payment-recovery-analytics',
+        tagline: 'Failed payments worth chasing first, with reasons you can act on.',
+        description:
+          'Finance-sector flagship pairing data analytics with AI: a synthetic failed-payment pipeline into a SQLite warehouse, with data-quality checks quarantining 75 rows before 10,000 attempts are loaded. SQL analytics show 36.40% of failed payments recovered overall, authentication_required failures recovering at 57.40% against 16.78% for do_not_honour, first retries at 44.19% against 21.62% on the fourth retry, and direct debit at 44.49% against 32.57% for card. A Gradient Boosting recovery model (ROC-AUC 0.687) ranks the recovery queue so the top 10% of scores holds 15.82% of all recoveries, each payment comes with plain-English recovery reasons, and a briefing has all 12 of its numbers verified before it goes out. 8 tests green.',
+        year: '2026',
+        badge: 'Flagship',
+        tags: ['Python', 'SQL', 'SQLite', 'Scikit-learn', 'Payment analytics'],
+        metrics: ['10,000 attempts loaded, 75 quarantined', 'Recovery 36.40%, authentication 57.40%', 'ROC-AUC 0.687, top-decile capture 15.82%'],
+        links: [
+          {
+            label: 'View on GitHub',
+            url: 'https://github.com/Jagadeesh5045/AI-builds/tree/main/flagship/payment-recovery-analytics',
+          },
+        ],
+        art: 'linear-gradient(135deg, #111827 0%, #065f46 55%, #f59e0b 100%)',
+      },
+      {
         id: 'ed-flow-analytics',
         name: 'ed-flow-analytics',
         tagline: 'Four-hour breaches you can see coming, with reasons you can act on.',
@@ -667,6 +685,7 @@ export const PROFILE = {
     'Service desk KPI reporting',
     'Fraud and risk analytics',
     'AML and financial crime analytics',
+    'Payment recovery analytics',
     'Health analytics',
     'Scikit-learn',
     'Flask and FastAPI',
