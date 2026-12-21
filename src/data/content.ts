@@ -156,6 +156,24 @@ export const ROWS: Row[] = [
         art: 'linear-gradient(135deg, #082f2e 0%, #0f766e 55%, #38bdf8 100%)',
       },
       {
+        id: 'index-tuning-lab',
+        name: 'index-tuning-lab',
+        tagline: 'Slow queries, fixed with proof instead of guesses.',
+        description:
+          'SQL query tuning lab over a seeded, skewed e-commerce orders database (120,000 orders, 222,087 order items, 120,000 payments): five named reporting queries run first with no secondary indexes, then again after six designed composite, covering and partial indexes. Every plan moves from SCAN to SEARCH USING COVERING INDEX and every result is checked byte-identical to baseline. Customer history drops from 7.48 ms to 0.04 ms and the pending-payments queue from 9.81 ms to 0.06 ms, while the two aggregate reports gain an honest 2x or so because summing a quarter of line items is work no index removes. The cost side is measured too: 19,604 KB of index storage and a 5,000-order insert batch at 62 ms with indexes vs 20 ms without. Three rewrite traps are demonstrated with wrong and right forms, including NOT IN over a nullable column returning 0 customers who never ordered where NOT EXISTS returns the true 1,200. 9 tests green.',
+        year: '2026',
+        badge: 'Project',
+        tags: ['SQL', 'SQLite', 'Python', 'Query tuning'],
+        metrics: ['120,000 orders, 5 workload queries', 'Customer history 7.48 ms to 0.04 ms, results identical', 'NOT IN trap: 0 vs true 1,200'],
+        links: [
+          {
+            label: 'View on GitHub',
+            url: 'https://github.com/Jagadeesh5045/AI-builds/tree/main/projects/index-tuning-lab',
+          },
+        ],
+        art: 'linear-gradient(135deg, #111827 0%, #065f46 55%, #a3e635 100%)',
+      },
+      {
         id: 'service-desk-kpi',
         name: 'service-desk-kpi',
         tagline: 'Support KPIs a manager can actually check.',
@@ -676,6 +694,7 @@ export const PROFILE = {
   skills: [
     'SQL',
     'Advanced SQL (window functions, CTEs)',
+    'SQL query tuning and index design',
     'Python',
     'Power BI',
     'Excel',
