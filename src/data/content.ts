@@ -48,6 +48,24 @@ export const ROWS: Row[] = [
     subtitle: 'Data analytics: pipelines, models and dashboards',
     items: [
       {
+        id: 'outpatient-dna-analytics',
+        name: 'outpatient-dna-analytics',
+        tagline: 'Missed appointments you can see coming, with reasons you can act on.',
+        description:
+          'Health-sector flagship pairing data analytics with AI: a synthetic outpatient appointment pipeline into a SQLite warehouse, with data-quality checks quarantining 75 rows before 10,500 appointments are loaded. SQL analytics show 15.2% of appointments ended as a DNA (did not attend), orthopaedics highest at 18.9%, no reminder at 19.8% against 11.8% after a phone reminder, patients with 3 or more previous DNAs missing at 48.2% against 9.1% with none, and the most deprived quintile at 19.4% against 10.9% for the least deprived. At 20 minutes a slot, the 1,599 missed appointments represent 533.0 wasted clinic hours. A Gradient Boosting DNA-risk model (ROC-AUC 0.698) ranks the reminder queue so the riskiest 10% of appointments holds 28.8% of all DNAs, each high-risk appointment comes with plain-English reasons, and a briefing has all 11 claims and 27 numbers verified before it goes out. 12 tests green.',
+        year: '2026',
+        badge: 'Flagship',
+        tags: ['Python', 'SQL', 'SQLite', 'Scikit-learn', 'Outpatient DNA analytics'],
+        metrics: ['10,500 appointments loaded, 75 quarantined', 'DNA 15.2%, orthopaedics 18.9%', 'ROC-AUC 0.698, top-decile capture 28.8%'],
+        links: [
+          {
+            label: 'View on GitHub',
+            url: 'https://github.com/Jagadeesh5045/AI-builds/tree/main/flagship/outpatient-dna-analytics',
+          },
+        ],
+        art: 'linear-gradient(135deg, #082f2e 0%, #0f766e 55%, #f59e0b 100%)',
+      },
+      {
         id: 'payment-recovery-analytics',
         name: 'payment-recovery-analytics',
         tagline: 'Failed payments worth chasing first, with reasons you can act on.',
@@ -706,6 +724,7 @@ export const PROFILE = {
     'AML and financial crime analytics',
     'Payment recovery analytics',
     'Health analytics',
+    'Outpatient DNA analytics',
     'Scikit-learn',
     'Flask and FastAPI',
     'LLM and RAG systems',
