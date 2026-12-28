@@ -455,6 +455,24 @@ export const ROWS: Row[] = [
     items: [
       HERO,
       {
+        id: 'agent-toolguard',
+        name: 'agent-toolguard',
+        tagline: 'The model proposes the tool call. Code decides if it runs.',
+        description:
+          'A policy firewall between an LLM agent and its tools, in pure Python standard library: every proposed tool call is checked before it executes, covering argument schema, path traversal (including double-encoded forms), SSRF targets such as the cloud metadata address, destructive SQL, shell injection, refund approval limits, duplicate calls and per-session budgets. Each call is routed to allow, human approval or deny with machine-readable reason codes, and written to a hash-chained audit log where editing an earlier record breaks verification. On 43 labelled cases (12 benign, 4 approval, 27 attacks and malformed calls) every verdict matched policy intent with 0 false positives, at a mean check latency of 0.028 ms. 14 tests green.',
+        year: '2026',
+        badge: 'Project',
+        tags: ['Python', 'LLM agents', 'Guardrails', 'Security'],
+        metrics: ['43 labelled cases, all routed correctly', '0 false positives on benign work', 'Mean check latency 0.028 ms'],
+        links: [
+          {
+            label: 'View on GitHub',
+            url: 'https://github.com/Jagadeesh5045/AI-builds/tree/main/projects/agent-toolguard',
+          },
+        ],
+        art: 'linear-gradient(135deg, #1a0b2e 0%, #6d28d9 55%, #f59e0b 100%)',
+      },
+      {
         id: 'rag-eval-lab',
         name: 'rag-eval-lab',
         tagline: 'An evaluation harness for measuring retrieval quality.',
@@ -730,6 +748,7 @@ export const PROFILE = {
     'LLM and RAG systems',
     'Natural Language Processing',
     'Evaluation and guardrails',
+    'Agent tool-call guardrails',
     'TensorFlow',
     'PyTorch',
     'Hugging Face',
